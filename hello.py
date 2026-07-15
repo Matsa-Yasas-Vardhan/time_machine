@@ -1,0 +1,1 @@
+print("Shinjutsu wa itsumo hitotsu\nThe truth is always only one")
